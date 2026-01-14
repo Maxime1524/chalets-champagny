@@ -16,7 +16,7 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   title: "Camillou et Pepegaston luxury chalets - Champagny-en-Vanoise",
   description:
-    "Location de chalets de charme à Champagny-en-Vanoise. Réservez en direct avec le propriétaire, sans frais de plateforme. Chalet Pepe Gaston et Chalet Camillou.",
+    "Location de chalets à Champagny-en-Vanoise. Réservez en direct avec le propriétaire, sans frais de plateforme. Chalet Pepe Gaston et Chalet Camillou.",
   keywords: [
     "Chalet Pepe Gaston Champagny",
     "Location Chalet Camillou Champagny",

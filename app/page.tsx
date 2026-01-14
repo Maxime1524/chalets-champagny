@@ -5,10 +5,10 @@ import { ChaletCard } from "@/components/chalet-card"
 const featuredChalets = [
   {
     id: "chalet-pepe-gaston",
-    name: "Chalet Pepe & Gaston",
+    name: "Chalet Pepe Gaston",
     location: "Champagny-en-Vanoise",
     description:
-      "Chalet de charme alliant authenticité savoyarde et confort moderne. Un refuge paisible pour vos séjours en montagne.",
+      "Chalet alliant authenticité savoyarde et confort moderne. Un refuge paisible pour vos séjours en montagne.",
     imageUrl: "/images/pepe-gaston-chalet.png",
   },
   {
@@ -36,7 +36,7 @@ export default function HomePage() {
 
         <div className="relative z-10 container mx-auto px-4 text-center text-white">
           <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-light mb-6 text-balance">
-            Chalets de charme
+            Chalets 
             <br />à Champagny-en-Vanoise
           </h1>
           <p className="text-xl md:text-2xl text-white/95 mb-12 max-w-2xl mx-auto leading-relaxed font-light">
@@ -57,7 +57,7 @@ export default function HomePage() {
               propriétaire.
             </p>
             <p>
-              Nos chalets de charme à Champagny-en-Vanoise vous offrent confort, authenticité et intimité au cœur des
+              Nos chalets à Champagny-en-Vanoise vous offrent confort, authenticité et intimité au cœur des
               Alpes, pour des séjours inoubliables en famille ou entre amis.
             </p>
           </div>
